@@ -1,1 +1,1 @@
-# Programa-o-Grupo-n-6-(ISTA, 2º ano)
+# Programação-Grupo-nº6 (ISTA, 2º ano)
